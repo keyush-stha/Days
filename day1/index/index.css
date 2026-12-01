@@ -1,0 +1,31 @@
+.TEXT {
+    width: fit-content;
+    padding: 0px;
+    background-color: blueviolet;
+
+    border: 2px solid;
+    border-color: aqua red ;
+
+    border-radius: 20px 40px;
+
+    box-shadow: 20px -30px 5px gold;
+}
+
+.TEXT: :hover{
+
+
+}
+
+#click {
+    color: white;
+    background-color: black;
+    border: 2px solid aqua;
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#click:hover {
+    background-color: aqua;
+    color: black;
+}

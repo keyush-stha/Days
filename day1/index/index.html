@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="index.css" rel="stylesheet" type="text/css">
+
+    <title>Not 1st HTML</title>
+
+    <script>
+        function bg()
+        {
+            var x = prompt("Enter a color");
+
+            document.body.style.backgroundColor = x;
+
+            if (x == "black")
+            {
+                document.getElementsByClassName('TEXT')[0].style.color = 'white';
+            }
+        }
+    </script>
+
+    <style>
+        b{
+            color:red;
+        }
+    </style>
+</head>
+
+<body bgcolor="black" style="color:white">
+
+    <h2>Random</h2>
+<br>
+
+    <div class="TEXT">
+        <h1 style="color:gold; text-shadow: 3px 3px 2px blue; font-size:60px">This is a Heading</h1> 
+
+        <p>This is a paragraph</p>
+
+        <b>This is a bold paragraph using b tag</b>
+
+        <p id="Yoo">A paragraph with id Yoo</p>
+
+        <p>
+            <span onclick="bg()" style="border:1px;" id="click">Click</span>
+            <-- to change the background color
+        </p>
+
+        <p id="blackMessage">:)</p>
+    </div>
+
+    <p class="greeting">
+        Namaste
+        <span>Nepal!</span>
+    </p>    
+
+    <a href="https://google.com" target="_blank"> GO to Google</a>
+
+    
+
+</body>
+</html>

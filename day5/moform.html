@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>advanced form</title>
+    </head>
+
+    <body>
+        <form style="border:1px solid black; width:fit-content; padding:10px">
+
+            <fieldset>
+
+            <legend>Personal information</legend>
+            
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="male">Male
+            <input type="radio" name="gender" value="female">Female
+            <input type="radio" name="gender" value="mothers">Others
+
+            <br>
+
+            <label>Hobbies:</label>
+            <input type="checkbox" name="hobbies" value="reading">Reading
+            <input type="checkbox" name="hobbies" value="swimming">Swimming
+            <input type="checkbox" name="hobbies" value="coding">Coding
+
+            <br>
+
+            <label>Country:</label>
+            <select name="country">
+                <option value="usa">USA</option>
+                <option value="canada">Canada</option>
+                <option value="uk">UK</option>
+            </select>
+
+            <br>
+            
+            <label>Message:</label>
+            <textarea name="message" rows="4" cols="50"></textarea>
+
+            <br>
+
+            <label>Upload File:</label>
+            <input type="file" name="file">
+
+            <br>
+
+            <input type="date" name="date">Date
+
+            <br>
+
+            <input type="color" name="color">Color
+
+            <br>
+
+            <input type="range" min="0" max="100">Slider
+
+            <br>
+
+            <input type="submit" value="Submit"> 
+            <input type="reset" value="Reset">
+
+            </fieldset>
+            
+        </form>
+    </body>
+</html>
