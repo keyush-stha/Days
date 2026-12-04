@@ -1,0 +1,42 @@
+.F1{
+    border: 1px solid white;
+    background-color: #492424;
+    BORDER-RADIUS: 10PX;
+    width:fit-content;
+    mar
+}
+
+.F2{
+    border: 1px solid white;
+    background-color: #492424;
+    BORDER-RADIUS: 10PX;
+    width:fit-content;
+}
+
+
+.ml{
+    border: 1px solid white;
+    background-color: #492424;
+    BORDER-RADIUS: 10PX;
+    width:fit-content;
+}
+
+img{
+    border: 1px solid white;
+    margin-left: 5%;
+    BORDER-RADIUS: 10PX;
+}
+
+.T1{
+    border: 1px solid white;
+    background-color: #287822;
+    BORDER-RADIUS: 10PX;
+    width:fit-content;
+    max-width: 80%;
+    padding: 10px;
+}
+
+h1{
+    text-align: center;
+    color: white;
+}
