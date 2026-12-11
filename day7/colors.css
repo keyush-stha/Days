@@ -1,0 +1,20 @@
+body {
+    background-color: #f17c7c;
+    color: #333;
+}
+
+h1 {
+    color: #fff;
+    text-align: center;
+    margin-top: 50px;
+}
+
+p{
+    font-size:25px;
+    text-align: center;
+}
+
+.container {
+    background-color: #7cbe89;
+}
+

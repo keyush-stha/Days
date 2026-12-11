@@ -1,0 +1,68 @@
+p {
+  font-size: 16px;
+}
+
+/* Class Selector */
+.highlight {
+  background-color: yellow;
+}
+
+/* ID Selector */
+#main-title {
+  color: red;
+  text-align: center;
+}
+
+/* Group Selector */
+h1, h2 {
+  font-family: Arial, sans-serif;
+}
+
+/* Universal Selector */
+* {
+  box-sizing: border-box;
+}
+
+/* Descendant Selector */
+div p {
+  color: green;
+}
+
+/* Child Selector */
+div > h2 {
+  color: purple;
+}
+
+/* Adjacent Sibling */
+h1 + p {
+  color: orange;
+}
+
+/* General Sibling */
+h1 ~ p {
+  font-weight: bold;
+}
+
+/* Attribute Selector */
+input[type="text"] {
+  border: 1px solid black;
+}
+
+.card > p {
+    color:red;
+
+}
+
+.sibling h1 + p {
+    color:gold;
+}
+
+.Gsibling h4 ~ p {
+    color:teal;
+    font-size:20px;
+}
+
+div [title="This is someting not new"] {
+    background-color: aqua;
+    padding:77px;
+}
